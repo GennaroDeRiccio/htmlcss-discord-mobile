@@ -1,0 +1,107 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 512px;
+    background-color: #191d7b;
+}
+
+.banner {
+    height: 17em;
+    background-image: url(../img/banner.png);
+    background-size: cover;
+}
+
+.banner_title {
+    margin: 60px 20px 20px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner_title h1 {
+    font-family: Sigmar;
+    line-height: 1;
+    font-size: 40px;
+}
+
+.banner_title p {
+    font-family: DM Sans;
+    padding: 10px 20px;
+}
+
+.banner_buttons {
+    font-family: DM Sans;
+}
+
+button {
+    padding: 12px 120px;
+    display: block;
+    margin: 8px auto;
+    border-radius: 10px;
+    border-style: none;
+}
+
+#open {
+    color: white;
+    padding: 12px 110px;
+    background-color: #5865f2;
+}
+
+.card {
+    width: 90%;
+    height: 39em;
+    background-image: url(../img/background.png);
+    background-size: cover;
+    margin: 60px auto;
+    padding: 50px 30px;
+    border-radius: 25px;
+    color: white;
+    position: relative;
+}
+
+.cube {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: -50px;
+    left: 80px;
+}
+
+.eyes {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: -50px;
+    left: 80px;
+}
+
+.card h2 {
+    font-family: Sigmar;
+    font-size: 33px;
+    line-height: 1;
+}
+
+.card p {
+    font-family: DM Sans;
+    
+}
+
+.video_bonus {
+    width: 400px;
+    height: 300px; 
+    margin: 10px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    
+}
+
+.video_bonus video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
